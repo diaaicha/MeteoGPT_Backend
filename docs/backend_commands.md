@@ -688,17 +688,6 @@ feature/b5-observability
 
 Ce fichier doit être complété lorsque de nouvelles commandes deviennent utiles.
 
-Par exemple, après les prochaines phases, il pourra recevoir les commandes
-associées à :
-
-```text
-RAG
-Qdrant
-actualisation ANACIM
-audio
-WhatsApp Cloud API
-tests d'intégration
-```
 
 L'objectif est que ce document reste le point de référence rapide pour travailler
 sur MeteoGPT sans devoir rechercher les commandes utilisées lors des phases
@@ -706,7 +695,7 @@ précédentes.
 
 
 
-QUESTIONS TEST RAG
+# 27. QUESTIONS TEST RAG
 
 python -c "from datetime import datetime; from zoneinfo import ZoneInfo; from rag_pipeline import process_text_request; r=process_text_request('Que montre cette image météo pour Dakar ? Donne-moi les températures qui y sont indiquées.', thread_id='backend-b4-real-multimodal', now=datetime(2026,9,17,17,0,tzinfo=ZoneInfo('Africa/Dakar'))); print(r)"
 
