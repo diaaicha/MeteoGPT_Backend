@@ -50,10 +50,11 @@ load_dotenv()
 
 GEMINI_MODEL = os.getenv(
     "GEMINI_MODEL",
-    "gemini-3.6-flash"
+    "gemini-3.5-flash-lite"
+    #"gemini-3.6-flash-lite"
 )
 
-GEMINI_TIMEOUT_MS = 30_000
+GEMINI_TIMEOUT_MS = 100_000
 
 GEMINI_TEMPERATURE = 0.2
 
